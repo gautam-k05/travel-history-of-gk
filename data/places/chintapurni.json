@@ -1,0 +1,109 @@
+{
+  "id": "chintapurni",
+  "name": "Chintapurni",
+  "startDate": "2021-07-17",
+  "endDate": "2021-07-18",
+  "coords": {
+    "lat": 31.8068,
+    "lon": 76.106
+  },
+  "theme": {
+    "name": "Peach",
+    "bg": "#f7d9b5",
+    "line": "rgba(160,80,30,.22)",
+    "accent": "#d9531e",
+    "font": "'Gochi Hand',cursive",
+    "note": "#ffe08a"
+  },
+  "short": "one of my first trips, kinda weird when i think back to it... we were such children 😅, as i am looking back at these picture, i am laughing and remebering the time.",
+  "about": "one of my first trips, kinda weird when i think back to it... we were such children 😅, as i am looking back at these picture, i am laughing and remebering the time. it rained that day, and we thought it was asthetic... kinda funny. I dont remenber much though, this was one of my first friends trip, and we had such fun. we recreated memes, tried to get good pics... failed ofc. i was do young and naive... still am hehe. yeah... the night travel and bus asthetic was quite nice even. i remember we didnt sleep and just did shanenigans. it was quite a trip",
+  "hero": "photos/chintapurni/hero-1.jpg",
+  "homePhotos": [
+    {
+      "src": "photos/chintapurni/home-1.jpg",
+      "r": "3/4"
+    },
+    {
+      "src": "photos/chintapurni/home-2.jpg",
+      "r": "3/4"
+    },
+    {
+      "src": "photos/chintapurni/home-3.jpg",
+      "r": "4/3"
+    },
+    {
+      "src": "photos/chintapurni/home-4.jpg",
+      "r": "4/3"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "photos/chintapurni/gallery-1.jpg",
+      "r": "3/4"
+    },
+    {
+      "src": "photos/chintapurni/gallery-2.jpg",
+      "r": "3/4"
+    },
+    {
+      "src": "photos/chintapurni/gallery-3.jpg",
+      "r": "3/4"
+    },
+    {
+      "src": "photos/chintapurni/gallery-4.jpg",
+      "r": "3/4"
+    }
+  ],
+  "ratings": [
+    {
+      "icon": "🧠",
+      "label": "My Memorability Rating",
+      "score": "6",
+      "why": "i was quite young and it was a spur of the momment trip."
+    },
+    {
+      "icon": "😎",
+      "label": "My Enjoyability Rating",
+      "score": "7",
+      "why": "planning a trip is half the fun of going... hehe"
+    }
+  ],
+  "stories": [
+    {
+      "title": "road side shoot",
+      "text": "we were litrally sitting on roads, downhill too, trying to get pictures. it was like, we wanted to get run over... so funny now that i think about it."
+    },
+    {
+      "title": "soda detour",
+      "text": "we say a stall of soda, and wanted to have it... it was all the way across the hill, we saw many soda stands on the way... but no we wanted to have that one only"
+    }
+  ],
+  "memory": {
+    "photo": "photos/chintapurni/memory-1.jpg",
+    "r": "3/4",
+    "text": "a nonsence pic, with quite a dark caption, my mind was truely dar back then... it actually started a trend, i made like 4-5 parts of different people with the same caption",
+    "tag": "#FirstTimeOut"
+  },
+  "people": [
+    {
+      "name": "the \"cool guy\" / organizer",
+      "photo": "photos/chintapurni/people-1-1.jpg"
+    },
+    {
+      "name": "i'm the elderst one",
+      "photo": "photos/chintapurni/people-2-1.jpg"
+    },
+    {
+      "name": "I'll do my own shit",
+      "photo": "photos/chintapurni/people-3-1.jpg"
+    },
+    {
+      "name": "the friend of a friend",
+      "photo": "photos/chintapurni/people-4-1.jpg"
+    }
+  ],
+  "peopleText": "friends went together... and did like so much weird shit.... with friends, i cant even remenber how quick the two days went by...",
+  "closing": "",
+  "relive": "sitting on the road for a pic",
+  "sign": "onwards to better trips"
+}

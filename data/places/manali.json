@@ -1,0 +1,129 @@
+{
+  "id": "manali",
+  "name": "manali",
+  "startDate": "2025-01-06",
+  "endDate": "2025-01-11",
+  "coords": {
+    "lat": 32.2455,
+    "lon": 77.1873
+  },
+  "theme": {
+    "name": "Sky",
+    "bg": "#cfe3ee",
+    "line": "rgba(40,90,140,.22)",
+    "accent": "#1f6fa8",
+    "font": "'Shadows Into Light',cursive",
+    "note": "#d6f0e0"
+  },
+  "short": "Okay this trip was not just Manali. It started with Chandigarh and then it went on to Manali. Then we went for a trek and then we went back to Manali. So many things were happening and we did everything in the span of 5 days.\n\nIt was so many things and I had booked things. I had planned things for everything. This was a fully fully planned trip. The people with me were quite overexcited so I had to handle them because I was the older one among everybody. The most interesting thing that happened was we tried to do a 13 km trek, which was an intermediate trek, by ourselves without a guide. One of us lost motivation and they were getting too tired so we had to stop midway. But we got fucking scammed, kind of. We went to the top, which was so nice with this person, but at the end they ended up taking some of our money, which was disappointing. That character was weird. On this trip as well we met so many people in hostels and while on the trek. We had to travel back 3 to 4 times to get more equipment. Every time we were getting warned by anyone. As the trip came to an end I wanted to see snowfall. I kid you not: the moment our bus left, within 30 minutes there was snowfall and I missed it, barely missed it. I was kind of sad because of that but it is what it is. I like the trip. I like the people that I went with and that's all that matters. ",
+  "about": "Okay this trip was not just Manali. It started with Chandigarh and then it went on to Manali. Then we went for a trek and then we went back to Manali. So many things were happening and we did everything in the span of 5 days.\n\nIt was so many things and I had booked things. I had planned things for everything. This was a fully fully planned trip. The people with me were quite overexcited so I had to handle them because I was the older one among everybody. The most interesting thing that happened was we tried to do a 13 km trek, which was an intermediate trek, by ourselves without a guide. One of us lost motivation and they were getting too tired so we had to stop midway. But we got fucking scammed, kind of. We went to the top, which was so nice with this person, but at the end they ended up taking some of our money, which was disappointing. That character was weird. On this trip as well we met so many people in hostels and while on the trek. We had to travel back 3 to 4 times to get more equipment. Every time we were getting warned by anyone. As the trip came to an end I wanted to see snowfall. I kid you not: the moment our bus left, within 30 minutes there was snowfall and I missed it, barely missed it. I was kind of sad because of that but it is what it is. I like the trip. I like the people that I went with and that's all that matters. ",
+  "hero": "photos/manali/hero-1.jpg",
+  "homePhotos": [
+    {
+      "src": "photos/manali/home-1.jpg",
+      "r": "4/3"
+    },
+    {
+      "src": "photos/manali/home-2.jpg",
+      "r": "3/4"
+    },
+    {
+      "src": "photos/manali/home-3.jpg",
+      "r": "3/4"
+    },
+    {
+      "src": "photos/manali/home-4.jpg",
+      "r": "3/4"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "photos/manali/gallery-1.jpg",
+      "r": "4/3"
+    },
+    {
+      "src": "photos/manali/gallery-2.jpg",
+      "r": "3/4"
+    },
+    {
+      "src": "photos/manali/gallery-3.jpg",
+      "r": "3/4"
+    },
+    {
+      "src": "photos/manali/gallery-4.jpg",
+      "r": "3/4"
+    }
+  ],
+  "ratings": [
+    {
+      "icon": "🧠",
+      "label": "My Memorability Rating",
+      "score": "9.5",
+      "why": "This was literally kind of a life-or-death thing."
+    },
+    {
+      "icon": "😎",
+      "label": "My Enjoyability Rating",
+      "score": "10",
+      "why": "I planned everything and everything went according to the plan."
+    }
+  ],
+  "stories": [
+    {
+      "title": "The walk to the hostel",
+      "text": "Okay we booked a bus and it stopped us like 3 km away from our hostel. I, for some reason, decided that, with our bags (two each), we were going to walk mostly uphill to our hostel because, guess what, we reached the place at 6 am. Our hostel check-in was at noon so we had a bunch of time to kill.\n\nI was like, these people have come to a mountain place. They must be healthy and they can walk uphill for a little bit. That was my first mistake: thinking that the people that are going to do a 13 km trek in 3 fucking days will not get tired, walking 3 km with bags."
+    },
+    {
+      "title": "The life-or-death slip",
+      "text": "While coming back from the peak, it is like 10 pm. It's fully dark and we have climbed down like 5 km and only 1 km was left. I climbed with ease. I was ahead of everybody and nothing was bothering me.\n\nI was just climbing down and down and I was coming. There was a very tricky U-turn and there was a lot of black ice there. Guess what? I slipped but the bhaiya actually came in handy. He kind of dove and saved me so it was not that bad to meet him."
+    },
+    {
+      "title": "The circle back to the shop.",
+      "text": "We were a bit overconfident about hiking and trekking, which we should not have been. In our first go we stopped at a shop, we got some equipment, and we started going towards the mountain. We met a few people that were coming back from the trek and we asked them, \"Is our equipment enough?\" They said, \"No, get some more equipment.\" We went back to the shop, we got more equipment, and then we were going towards the mountain again. We met another group of people and they said the fucking same thing. We had to get more equipment and we did like three or four times. "
+    },
+    {
+      "title": "The mountain was a slide.",
+      "text": "While going up, VK and Sahil actually slipped on some dry ice and it was like a slide. It was kind of scary but seeing them kind of fall down, it was funny as well."
+    },
+    {
+      "title": "Meeting the \"bhaiya\"",
+      "text": "Okay VK had given up halfway and we went a little far ahead. We sat there contemplating that we are not going to make it to the top. But when we were going back we saw VK coming towards us with a bhaiya and the bhaiya said, \"I will take you to the top and I won't take any money.\" Guess what? He took us to the top and he took all of our money."
+    },
+    {
+      "title": "The fight",
+      "text": "We were in the snow we were kind of playing and taking some pictures. I don't know. It was the past few days: I just got annoyed so much at VK and I just told him to shut the fuck up and go away. I was so angry. It was weird. "
+    }
+  ],
+  "memory": {
+    "photo": "photos/manali/memory-1.jpg",
+    "r": "3/4",
+    "text": "We went to this temple, which had a forest of long long trees. It was a mesmerizing view and me and Sahil took some pictures. We did a handshake there, which was like we invented kind of a handshake there and it was such a bro moment.",
+    "tag": "kinda overconfident on my trekking skills i was"
+  },
+  "people": [
+    {
+      "name": "the Excited one",
+      "photo": "photos/manali/people-1-1.jpg"
+    },
+    {
+      "name": "the over excite one",
+      "photo": "photos/manali/people-2-1.jpg"
+    },
+    {
+      "name": "the super overexcited one",
+      "photo": "photos/manali/people-3-1.jpg"
+    },
+    {
+      "name": "the Responsible one",
+      "photo": "photos/manali/people-4-1.jpg"
+    },
+    {
+      "name": "Vicky please - the dog.",
+      "photo": "photos/manali/people-5-1.jpg"
+    }
+  ],
+  "peopleText": "I was the senior among the group of overexcited children and I had to try to keep them in place. I got angry at one time at one of them, which was not good, but we sorted things out. The people were nice. They were just very excited to be there and so was I. It was a long trip so it was quite fun.",
+  "closing": "I was the caretaker for three children for a week. It was nice. We had some nice conversations but the only thing that I regret is not staying for another 1 hour in Manali because it snowed half an hour after I left. Like what the fuck?",
+  "relive": "I don't really want to relive this moment but I was so happy after I did not fall down the mountain. I was so happy and I was hugging my friends and everything. It was a nice moment.",
+  "sign": "I gained experience of how real trekking is done. And babysitting is not as fun when the children are fully grown up. "
+}

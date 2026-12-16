@@ -1,0 +1,125 @@
+{
+  "id": "triun-trek",
+  "name": "triun trek",
+  "startDate": "2025-12-22",
+  "endDate": "2025-12-25",
+  "coords": {
+    "lat": 32.2549,
+    "lon": 76.3265
+  },
+  "theme": {
+    "name": "Lilac",
+    "bg": "#e4def0",
+    "line": "rgba(90,70,150,.2)",
+    "accent": "#7a56c2",
+    "font": "'Indie Flower',cursive",
+    "note": "#fde2c4"
+  },
+  "short": "so, new experience... traveled a long distance by bike... was tiring af, but the fun aspect was also peak. the trek was so nice, we met all kind of people going up, the food up there was so good... or maybe we were just too hungry. The stay the night before was a blessing, as it was like hella affordable, and the place was so nice.\ngoing up the trek, with dogs... making little vlogs... exploring the peak, taking pics above the clouds... all was such an amazing feeling. Tied together with it was the humor of my friends. I am not even from UK, but my accent shifted so much just talking with them, that nobody could ever tell. At the peak, we did so many pictures, talked to so many people, hung out with the mountain dogs. Sleeping in tents was difficult NGL, but yeah the experience was nice there too. \nwaking up to see the sunrise was beautiful, the breath of fresh air... the sounds of nature... climbing up the rocks, just to get one last view at the peak, was such a refreshing experience.",
+  "about": "so, new experience... traveled a long distance by bike... was tiring af, but the fun aspect was also peak. the trek was so nice, we met all kind of people going up, the food up there was so good... or maybe we were just too hungry. The stay the night before was a blessing, as it was like hella affordable, and the place was so nice.\ngoing up the trek, with dogs... making little vlogs... exploring the peak, taking pics above the clouds... all was such an amazing feeling. Tied together with it was the humor of my friends. I am not even from UK, but my accent shifted so much just talking with them, that nobody could ever tell. At the peak, we did so many pictures, talked to so many people, hung out with the mountain dogs. Sleeping in tents was difficult NGL, but yeah the experience was nice there too. \nwaking up to see the sunrise was beautiful, the breath of fresh air... the sounds of nature... climbing up the rocks, just to get one last view at the peak, was such a refreshing experience.",
+  "hero": "photos/triun-trek/hero-1.jpg",
+  "homePhotos": [
+    {
+      "src": "photos/triun-trek/home-1.jpg",
+      "r": "4/3"
+    },
+    {
+      "src": "photos/triun-trek/home-2.jpg",
+      "r": "3/4"
+    },
+    {
+      "src": "photos/triun-trek/home-3.jpg",
+      "r": "3/4"
+    },
+    {
+      "src": "photos/triun-trek/home-4.jpg",
+      "r": "3/4"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "photos/triun-trek/gallery-1.jpg",
+      "r": "3/4"
+    },
+    {
+      "src": "photos/triun-trek/gallery-2.jpg",
+      "r": "3/4"
+    },
+    {
+      "src": "photos/triun-trek/gallery-3.jpg",
+      "r": "3/4"
+    },
+    {
+      "src": "photos/triun-trek/gallery-4.jpg",
+      "r": "3/4"
+    }
+  ],
+  "ratings": [
+    {
+      "icon": "🧠",
+      "label": "My Memorability Rating",
+      "score": "8.5",
+      "why": "the pain and joy of riding on a bike for 8 hours can never be forgotten"
+    },
+    {
+      "icon": "😎",
+      "label": "My Enjoyability Rating",
+      "score": "8",
+      "why": "the people with me made it memorable"
+    }
+  ],
+  "stories": [
+    {
+      "title": "app bande badhiya ho, bss khana der se late ho",
+      "text": "so when we were just heading out from chandigarh, we stopped at a dhaba, and ordered food. they were taking a bit of time to get the food ready, and Mishra... the carefree one, was getting impatient... as he has just burned his shoe on the exaust of the bike. when the food came and we ate it... the food was fine and the waiter was quite friendly... but before heading out... mishra said to the waiter 'app bande badhiya ho, bss khana der se late ho'"
+    },
+    {
+      "title": "Bikes on the hill",
+      "text": "Okay me and Harsh were on a bike and we were going up to the starting point of the Triund trek. The terrain there was fully off-road and there was a big khai right next to us. I was screaming at Harsh: \"Why did we bring our fucking motorcycles to go to the top of where we are going to start the trek?\" I was so scared. While we were going up, there was a car stuck in the dirt of the off-road and we went and helped them. It was such an amazing experience."
+    },
+    {
+      "title": "in the tent with Mishra",
+      "text": "At night me and Mishra were together in one tent and we both couldn't sleep because of the cold temperature. We both were talking random shit and we were talking about studies, his cricket things, and many other things. On the other side there was the tent with Harsh and Priyanshu in it and they were listening to us and kind of laughing. It was funny."
+    },
+    {
+      "title": "The plumbing problem",
+      "text": "Okay on top of the trek, there was no plumbing and no running water. I will just leave it at that."
+    },
+    {
+      "title": "Bhaiya, khana bahut achha hai. Thoda aur dena.",
+      "text": "When it was time for dinner, Mishra was super hungry and he took two to three servings of the meal that bhaiya made for us. As I mentioned before, there was a plumbing problem on top of the hill. At night......... I would like not to say anything."
+    },
+    {
+      "title": "Goats on the road",
+      "text": "While coming back, me and Priyanshu were on the same bike. Instead of taking the highway route, I kind of misdirected Priyanshu to take the village route. While going through the village route, we saw a bunch of goats that were coming our way and we had to stop for them. They were so cute and it was very nice to see so many goats at such an unexpected time."
+    }
+  ],
+  "memory": {
+    "photo": "photos/triun-trek/memory-1.jpg",
+    "r": "3/4",
+    "text": "When I woke up in the morning, there was this friendly-ass dog there. He was going up, putting his paws on everybody, and we were just taking some pictures. We had this dog right next to us so we took the dog with us and we had some pictures with it.\n\nThe dog was very photogenic as well and it was so happy to be in the pictures. It came into my lap and we sat there for a while. We saw the sunrise together and it was such a nice experience.",
+    "tag": "Back pain was real."
+  },
+  "people": [
+    {
+      "name": "horse",
+      "photo": "photos/triun-trek/people-1-1.jpg"
+    },
+    {
+      "name": "priyanshi",
+      "photo": "photos/triun-trek/people-2-1.jpg"
+    },
+    {
+      "name": "mishra",
+      "photo": "photos/triun-trek/people-3-1.jpg"
+    },
+    {
+      "name": "hehe, its me",
+      "photo": "photos/triun-trek/people-4-1.jpg"
+    }
+  ],
+  "peopleText": "This was my first trip with my Thapar friends and it was so nice, solely because of the people that I was with. None of them were slack-offs or anything that I have experienced previously on my trips and they were also cheerful and so funny throughout all of the trip.",
+  "closing": "This was my trip after the exams and this trip was like, \"I have been to this place but not like this.\" The trek was easy but we couldn't go to the second peak. That was disappointing but still we went and we had fun and that's all that matters.",
+  "relive": "Okay me and Mishra went to this ramen place. It was not authentic ramen but it was packaged Bultak ramen only. It was still a nice experience to have, sitting in an authentic place where I can eat ramen. There was manga there and it was lovely.",
+  "sign": "The GoPro footage is never reaching us, is it?"
+}
