@@ -1,6 +1,6 @@
 import React,{useEffect,useRef,useState} from 'react';
 import {PLACES,formatRange,url,ratio,themeStyle,NOTES,person,go} from './lib';
-import {Pol,H,Strip,Torn,Trees} from './ui';
+import {Pol,H,Strip,Torn,Trees,Fit} from './ui';
 const SLIDE='sec ruled relative fit pl-14 md:pl-28 pr-4 md:pr-12 pt-[clamp(2.7rem,7dvh,3.6rem)] pb-3 flex flex-col gap-[1.5dvh]';
 const Split=({both,children})=><div className={'flex-1 min-h-0 grid gap-[1.5dvh] md:gap-10 '+(both?'grid-rows-[11fr_8fr] md:grid-rows-1 md:grid-cols-[1.25fr_1fr]':'grid-cols-1')}>{children}</div>;
 const Col=({second,children})=><div className={'flex flex-col min-h-0 gap-[1.2dvh] '+(second?'border-t-2 border-dashed border-black/25 pt-[1.2dvh] md:border-t-0 md:pt-0 md:border-l-2 md:pl-8':'')}>{children}</div>;
@@ -25,9 +25,9 @@ export default function Place({id}){
      {P.hero&&<img src={url(P.hero)} alt="" className="absolute inset-0 w-full h-full object-cover"/>}
      <div className="absolute inset-0" style={{background:'linear-gradient(to bottom,rgba(20,15,25,.55),transparent 45%,rgba(20,15,25,.45))'}}/>
      <div className="absolute left-14 md:left-28 bottom-[5dvh] text-white fade"><h1 className="wavy leading-none" style={{fontSize:'clamp(2.6rem,9dvh,6.5rem)'}}>{P.name}</h1><p className="k tm mt-3 opacity-90">📅 {formatRange(P.startDate,P.endDate)}</p></div></div>
-    <div className="ruled relative flex-[6] min-h-0 pl-14 md:pl-28 pr-5 md:pr-16 pt-[4dvh] pb-14 overflow-hidden"><Torn/>
-     <h2 className="t1 wavy -rotate-1 origin-left">About the Trip</h2>
-     <p className="mt-[2.5dvh] max-w-3xl leading-snug" style={{fontSize:'clamp(1.2rem,3.4dvh,2.2rem)'}}>{P.about||P.short}</p>
+    <div className="ruled relative flex-[6] min-h-0 pl-14 md:pl-28 pr-5 md:pr-16 pt-[4dvh] pb-14 overflow-hidden flex flex-col"><Torn/>
+     <h2 className="t1 wavy -rotate-1 origin-left shrink-0">About the Trip</h2>
+     <Fit max={38} cls="mt-[2.5dvh] max-w-3xl pb-1">{P.about||P.short}</Fit>
      {S.length>1&&<button onClick={()=>go('s1')} className="k ts absolute bottom-3 left-1/2 -translate-x-1/2 border border-current rounded-full px-5 py-1.5 whitespace-nowrap" onClickCapture={e=>{e.currentTarget.blur();go(S[1][0])}}>Scroll to see more <span className="bob">⌄</span></button>}<Trees/></div>
    </section>
    {(g.length||rt.length)>0&&<section id="s1" className={SLIDE}>
@@ -41,16 +41,16 @@ export default function Place({id}){
     <Trees/></section>}
    {(st.length||m.text||m.photo)&&<section id="s2" className={SLIDE}><Split both={st.length>0&&!!(m.text||m.photo)}>
     {st.length>0&&<Col><H w={-1.5}>Stories from the Trip ✈</H><div className="flex-1 min-h-0 grid grid-cols-2 auto-rows-fr gap-2 md:gap-3">
-     {st.slice(0,6).map((s,i)=><div key={i} className={'note relative min-h-0 overflow-hidden '+(i===st.length-1&&st.length%2?'col-span-2':'')} style={{background:NOTES[i%5],transform:`rotate(${[-2,1.5,1,-1.5,-1,1][i]}deg)`,padding:'1.4dvh 1.6dvh'}}><h3 className="tn wavy" style={{textUnderlineOffset:4}}>{s.title}</h3><p className="k ts mt-1">{s.text}</p></div>)}</div></Col>}
+     {st.slice(0,6).map((s,i)=><div key={i} className={'note relative min-h-0 overflow-hidden flex flex-col '+(i===st.length-1&&st.length%2?'col-span-2':'')} style={{background:NOTES[i%5],transform:`rotate(${[-2,1.5,1,-1.5,-1,1][i]}deg)`,padding:'1.4dvh 1.6dvh'}}><h3 className="tn wavy shrink-0" style={{textUnderlineOffset:4}}>{s.title}</h3><Fit k max={17} min={9} cls="mt-1">{s.text}</Fit></div>)}</div></Col>}
     {(m.text||m.photo)&&<Col second={st.length>0}><H>My Best Memory</H><div className="flex-1 min-h-0 flex md:flex-col gap-3 md:gap-4 items-center">
      {m.photo&&<Pol src={url(m.photo)} r={ratio(m.r)} rot={-3} cls="w-[46%] md:w-[85%] h-full md:h-auto md:flex-1 shrink-0"/>}
-     <div className="min-w-0"><p className="tb -rotate-1">{m.text}</p>{m.tag&&<Strip cls="mt-2 -rotate-2">{m.tag} ♡</Strip>}</div></div></Col>}
+     <div className="flex-1 min-w-0 min-h-0 self-stretch md:self-auto md:flex-none md:h-[34%] flex flex-col gap-2"><Fit max={26}>{m.text}</Fit>{m.tag&&<Strip cls="shrink-0 w-fit -rotate-2">{m.tag} ♡</Strip>}</div></div></Col>}
    </Split><Trees/></section>}
    {(pp.length||P.closing||P.relive)&&<section id="s3" className={SLIDE}><Split both={pp.length>0&&!!(P.closing||P.relive||P.sign)}>
     {pp.length>0&&<Col><H>People I Travelled With</H><div className="flex-1 min-h-0 grid grid-cols-3 auto-rows-fr gap-2 md:gap-4 px-1">
      {pp.slice(0,5).map((x,i)=><Pol key={i} src={x.photo?url(x.photo):person()} label={x.name} r={.75} rot={[-6,2,5,-3,4][i]}/>)}
-     {P.peopleText&&<div className="min-h-0 overflow-hidden"><p className="k ts md:tm -rotate-1">{P.peopleText} ♡</p></div>}</div></Col>}
-    {(P.closing||P.relive||P.sign)&&<Col second={pp.length>0}>{P.closing&&<><H>Closing Thoughts</H><p className="tm">{P.closing}</p></>}
+     {P.peopleText&&<div className="min-h-0 overflow-hidden flex flex-col"><Fit k max={20} min={9}>{P.peopleText+' ♡'}</Fit></div>}</div></Col>}
+    {(P.closing||P.relive||P.sign)&&<Col second={pp.length>0}>{P.closing&&<><H>Closing Thoughts</H><Fit max={24}>{P.closing}</Fit></>}
      {P.relive&&<div className="note rotate-1 shrink-0" style={{background:'var(--note)',padding:'1.4dvh 1.8dvh'}}><h3 className="tn wavy">If I Could Relive One Moment…</h3><p className="k ts mt-1">{P.relive} ♡</p></div>}
      {P.sign&&<p className="t2 mt-auto -rotate-2 w-fit px-4 py-1" style={{background:'color-mix(in srgb,var(--ac) 28%,transparent)'}}>{P.sign} ♡ 🧭</p>}</Col>}
    </Split><Trees/></section>}

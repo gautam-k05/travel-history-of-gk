@@ -33,21 +33,29 @@ function Destination({p,next}){const ph=(p.homePhotos||[]).slice(0,4),m=p.memory
   <button onClick={()=>go(next.id)} className="absolute left-14 md:left-28 bottom-[28px] md:bottom-[40px] translate-y-1/2 text-left"><span className="k ts block opacity-50 uppercase tracking-widest">Next place</span><span className="t2 block">{next.label}</span></button>
   <a href={'#/place/'+p.id} className="k ts absolute right-4 md:right-12 bottom-[14px] md:bottom-[28px] border border-current rounded-full px-3 py-1" style={{color:'var(--ac)'}}>Open full page →</a>
  </section>)}
-// Rough offline map (no API key needed)
+// Rough offline map (no API key needed). Opens on India; "World" is one click away.
 const LAND=[[[66,-168],[70,-140],[72,-95],[70,-80],[55,-60],[48,-55],[42,-70],[30,-80],[26,-97],[20,-105],[15,-90],[8,-80],[18,-105],[32,-117],[48,-125],[60,-140]],[[36,-10],[43,-9],[50,0],[58,10],[70,30],[77,100],[68,180],[55,160],[45,140],[30,122],[20,110],[5,100],[15,95],[8,80],[20,72],[25,55],[15,40],[35,35],[38,25],[37,10]],[[35,-17],[37,10],[30,32],[12,43],[-5,40],[-34,20],[-20,12],[5,-5],[20,-17]],[[10,-75],[-5,-35],[-35,-55],[-55,-70],[-20,-70],[0,-80]],[[-12,115],[-12,150],[-38,148],[-34,116]]];
+const INDIA=[[37,74.8],[36,77.8],[35.4,79.2],[34.3,78.8],[32.8,79.5],[31,79],[30.2,80.2],[28.8,81],[27.5,84],[27.2,88],[27.9,88.8],[28,91],[27.8,93.5],[28.8,96],[27.2,97.3],[25.5,95],[23.5,93.4],[22,92.6],[24,91.8],[25.2,89.8],[26.2,89.8],[26.5,88.3],[25.4,88.2],[22.5,88.7],[21.6,87],[19.8,86.3],[17,82.3],[15.5,80.2],[13,80.3],[10.3,79.8],[8.1,77.5],[9,76.4],[12,75],[15,74],[18.5,72.8],[21,72.6],[22.3,69],[23.2,68.8],[24.5,71],[26,70],[28,70],[30,71.5],[31.2,74.5],[32.5,74.6],[34,73.7],[35.5,74.3]];
+const LANKA=[[9.8,80.2],[8,81.1],[6,80.6],[6.6,79.8]];
 const P=([la,lo])=>[(lo+180)*4,(90-la)*4];
-function MapView(){const pts=PLACES.filter(p=>p.coords&&p.coords.lat!=null&&p.coords.lon!=null);const [zoom,setZ]=React.useState(false);
+const poly=a=>a.map(q=>P(q).join(',')).join(' ');
+const VIEWS={india:'978 200 144 144',world:'0 0 1440 720'};
+const inIndia=p=>p.coords.lat>=5&&p.coords.lat<=38&&p.coords.lon>=66&&p.coords.lon<=99;
+function MapView(){
+ const pts=PLACES.filter(p=>p.coords&&p.coords.lat!=null&&p.coords.lon!=null);const [view,setV]=React.useState('india');
  if(!pts.length)return null;
- const xy=pts.map(p=>P([p.coords.lat,p.coords.lon]));let vb='0 0 1440 720';
- if(zoom){const xs=xy.map(a=>a[0]),ys=xy.map(a=>a[1]);let w=Math.max(Math.max(...xs)-Math.min(...xs),60)*1.6,h=w/2,cx=(Math.max(...xs)+Math.min(...xs))/2,cy=(Math.max(...ys)+Math.min(...ys))/2;if(Math.max(...ys)-Math.min(...ys)>h*.7){h=(Math.max(...ys)-Math.min(...ys))*1.6;w=h*2}vb=`${cx-w/2} ${cy-h/2} ${w} ${h}`}
- const k=zoom?+vb.split(' ')[2]/1440:1;
+ const vb=VIEWS[view],w=+vb.split(' ')[2],k=w/1440,u=view==='india'?w*.012:w*.0035;
+ const shown=view==='india'?pts.filter(inIndia):pts,hidden=pts.length-shown.length;
  return(<section id="map" className="sec relative fit pl-14 md:pl-28 pr-4 md:pr-12 pt-[clamp(2.7rem,7dvh,3.6rem)] pb-4 flex flex-col gap-3" style={{backgroundColor:'#e4def0',backgroundImage:'linear-gradient(transparent 30px,rgba(90,70,150,.2) 31px,transparent 32px)',backgroundSize:'100% 32px','--ac':'#7a56c2'}}>
-  <div className="flex items-end justify-between"><h2 className="t1 wavy">The Map</h2><button onClick={()=>setZ(!zoom)} className="k ts border border-current rounded-full px-3 py-1">{zoom?'Show world':'Zoom to my trips'}</button></div>
+  <div className="flex items-end justify-between gap-2"><h2 className="t1 wavy">The Map</h2>
+   <div className="flex gap-2 k ts">{[['india','India'],['world','World']].map(([v,l])=><button key={v} onClick={()=>setV(v)} className={'border border-current rounded-full px-3 py-1 '+(view===v?'bg-black text-white border-black':'')}>{l}</button>)}</div></div>
   <div className="flex-1 min-h-0 rounded-sm border border-black/20 overflow-hidden" style={{background:'#efe3c8'}}>
    <svg viewBox={vb} className="w-full h-full" preserveAspectRatio="xMidYMid meet">
-    {LAND.map((l,i)=><polygon key={i} points={l.map(q=>P(q).join(',')).join(' ')} fill="#d9c7a0" stroke="#7a5c3a" strokeOpacity=".6" strokeWidth={k}/>)}
-    {pts.map((p,i)=>{const [x,y]=xy[i];return <g key={p.id} style={{cursor:'pointer'}} onClick={()=>go(p.id)}><circle cx={x} cy={y} r={9*k} fill="#ef4444" fillOpacity=".3"/><circle cx={x} cy={y} r={5*k} fill="#ef4444" stroke="#fff" strokeWidth={1.5*k}/><text x={x+10*k} y={y-8*k} fontSize={26*k} fill="#2b241e" fontFamily="Caveat,cursive">{p.name.split(',')[0]}</text></g>})}
-   </svg></div></section>)}
+    {view==='world'?LAND.map((l,i)=><polygon key={i} points={poly(l)} fill="#d9c7a0" stroke="#7a5c3a" strokeOpacity=".6" strokeWidth={k}/>)
+     :[INDIA,LANKA].map((l,i)=><polygon key={i} points={poly(l)} fill="#d9c7a0" stroke="#7a5c3a" strokeOpacity=".7" strokeWidth={k*1.5} strokeLinejoin="round"/>)}
+    {shown.map((p,i)=>{const [x,y]=P([p.coords.lat,p.coords.lon]);return <g key={p.id} style={{cursor:'pointer'}} onClick={()=>go(p.id)}><circle cx={x} cy={y} r={u*1.8} fill="#ef4444" fillOpacity=".3"/><circle cx={x} cy={y} r={u} fill="#ef4444" stroke="#fff" strokeWidth={u*.3}/><text x={x+u*2.2} y={y+(i%2?u*3.6:-u*1.6)} fontSize={u*4.2} fill="#2b241e" fontFamily="Caveat,cursive">{p.name.split(',')[0]}</text></g>})}
+   </svg></div>
+  <p className="k ts opacity-60">{hidden>0?`${hidden} trip${hidden>1?'s are':' is'} outside India — tap “World” to see ${hidden>1?'them':'it'}. `:''}Rough outline, not to scale.</p></section>)}
 export default function Home({target}){
  const nexts=PLACES.map((p,i)=>PLACES[i+1]?{id:PLACES[i+1].id,label:PLACES[i+1].name}:{id:'map',label:'The Map'});
  const hasMap=PLACES.some(p=>p.coords&&p.coords.lat!=null);
